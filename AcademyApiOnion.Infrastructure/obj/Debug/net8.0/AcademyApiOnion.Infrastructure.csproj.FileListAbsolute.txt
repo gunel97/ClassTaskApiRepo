@@ -1,0 +1,15 @@
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\bin\Debug\net8.0\AcademyApiOnion.Infrastructure.deps.json
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\bin\Debug\net8.0\AcademyApiOnion.Infrastructure.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\bin\Debug\net8.0\AcademyApiOnion.Infrastructure.pdb
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\bin\Debug\net8.0\AcademyApiOnion.Domain.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\bin\Debug\net8.0\AcademyApiOnion.Domain.pdb
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyA.061E9457.Up2Date
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\refint\AcademyApiOnion.Infrastructure.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\AcademyApiOnion.Infrastructure.pdb
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Infrastructure\obj\Debug\net8.0\ref\AcademyApiOnion.Infrastructure.dll

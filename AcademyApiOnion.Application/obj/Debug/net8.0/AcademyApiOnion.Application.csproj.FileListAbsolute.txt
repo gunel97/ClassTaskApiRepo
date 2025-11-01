@@ -1,0 +1,15 @@
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\bin\Debug\net8.0\AcademyApiOnion.Application.deps.json
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\bin\Debug\net8.0\AcademyApiOnion.Application.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\bin\Debug\net8.0\AcademyApiOnion.Application.pdb
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\bin\Debug\net8.0\AcademyApiOnion.Domain.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\bin\Debug\net8.0\AcademyApiOnion.Domain.pdb
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyA.EFD790CB.Up2Date
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\refint\AcademyApiOnion.Application.dll
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\AcademyApiOnion.Application.pdb
+C:\Users\Lenovo\source\repos\AcademyApiOnion\AcademyApiOnion.Application\obj\Debug\net8.0\ref\AcademyApiOnion.Application.dll
